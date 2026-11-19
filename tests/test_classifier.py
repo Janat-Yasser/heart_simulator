@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Janat Yasser. All rights reserved.
 """The analyser must recognise every rhythm the simulator can generate, measure the
 heart rate correctly up to 220 bpm, and report the intervals it claims to measure."""
 import itertools

@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Janat Yasser. All rights reserved.
 """The MIT-BIH-trained beat classifier, applied to the simulator's own ECG."""
 from collections import Counter
 

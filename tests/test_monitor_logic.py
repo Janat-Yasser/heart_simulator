@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Janat Yasser. All rights reserved.
 """Pleth, alarms and quiz logic behind the monitor (no GUI needed)."""
 import numpy as np
 
